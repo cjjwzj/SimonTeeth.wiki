@@ -39,3 +39,9 @@ public void onCharacteristicWrite(BluetoothGatt gatt,
 ```
 
 执行可靠写入将触发`onReliableWriteCompleted(BluetoothGatt gatt, int status)`回调.
+
+# [常用Ble的UUID](https://github.com/cjjwzj/SimonTeeth/blob/master/app/src/main/java/cn/sinowonder/bluetoothtest/NormalUUID.kt)
+
+
+
+
