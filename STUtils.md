@@ -1,20 +1,20 @@
 # 工具类方法介绍  
-### isSupportedBle  
+* isSupportedBle  
 > 判断设备是否支持BLE蓝牙  
 
-### enableBlueToothSilently  
+* enableBlueToothSilently  
 > 静默开启蓝牙  
 
-### closeBlueTooth  
+* closeBlueTooth  
 > 关闭蓝牙  
 
-### enableBlueToothWithDialog  
+* enableBlueToothWithDialog  
 > 通过系统弹窗请求开启蓝牙  
 
-### requestChangeMtu  
+* requestChangeMtu  
 > 请求远程设备更改Mtu  
 
-### isScanning  
+* isScanning  
 > 判断是否在扫描中  
 
 ### detectCharacteristic   
